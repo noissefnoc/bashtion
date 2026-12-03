@@ -2,7 +2,7 @@
 go = "1.27.4"
 bats = "1.14.0"
 "go:github.com/gomutants/gomutants" = "0.7.4"
-prek = "0.5.12"
+prek = "0.6.0"
 golangci-lint = "2.15.0"
 jactionlint = "2.7.0"
 zizmor = "1.33.1"
