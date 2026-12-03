@@ -50,10 +50,10 @@ jobs:
           fi
 
           if [[ -n "$changed" ]]; then
-            if printf '%s\n' "$changed" | grep -Eq '(\.go$|^go\.(mod|sum)$|^\.golangci\.yaml$|^mise\.toml$|^examples/|^internal/bashtion/guide\.md$|^skills/bashtion/SKILL\.md$)'; then
+            if grep -Eq '(\.go$|^go\.(mod|sum)$|^\.golangci\.yaml$|^mise\.toml$|^examples/|^internal/bashtion/guide\.md$|^skills/bashtion/SKILL\.md$)' <<< "$changed"; then
               go_changed=true
             fi
-            if printf '%s\n' "$changed" | grep -Eq '(^\.github/workflows/|^mise\.toml$)'; then
+            if grep -Eq '(^\.github/workflows/|^mise\.toml$)' <<< "$changed"; then
               wf_changed=true
             fi
           fi
