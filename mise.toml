@@ -9,7 +9,7 @@ zizmor = "1.33.1"
 shellcheck = "0.12.0"
 gitleaks = "8.30.1"
 syft = "1.57.2"
-gh = "2.106.0"
+gh = "2.106.1"
 "go:golang.org/x/vuln/cmd/govulncheck" = "1.10.0"
 
 [tasks.lint-go]
