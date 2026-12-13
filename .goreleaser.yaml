@@ -32,6 +32,34 @@ checksum:
 sboms:
   - artifacts: archive
 
+release:
+  header: |
+    ## Highlights
+
+    `{{ .Tag }}` includes the latest updates, fixes, and dependency maintenance for `bashtion`.
+
+    ---
+  footer: |
+    ---
+
+    ## Installation
+
+    ```bash
+    # via mise
+    mise use github:noissefnoc/bashtion@{{ .Tag }}
+
+    # from source (Go 1.27+)
+    go install github.com/noissefnoc/bashtion/cmd/bashtion@{{ .Tag }}
+    ```
+
+    Pre-compiled static binaries (`CGO_ENABLED=0`) for Linux and macOS (`amd64` / `arm64`), checksums, SPDX/Syft SBOMs (`.sbom.json`), and build provenance attestations are attached below.
+    {{- if .PreviousTag }}
+
+    ---
+
+    **Full Changelog**: https://github.com/noissefnoc/bashtion/compare/{{ .PreviousTag }}...{{ .Tag }}
+    {{- end }}
+
 changelog:
   use: github
   sort: asc
