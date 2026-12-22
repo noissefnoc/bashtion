@@ -45,9 +45,9 @@ repos:
         pass_filenames: false
 
       # --- GitHub Actions Checks ---
-      - id: jactionlint
-        name: jactionlint
-        entry: jactionlint
+      - id: arbitre
+        name: arbitre
+        entry: arbitre
         language: system
         files: ^\.github/workflows/.*\.ya?ml$
 

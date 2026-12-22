@@ -84,7 +84,7 @@ jobs:
         if: needs.changes.outputs.go == 'true'
         run: mise run scan-vulns
 
-      - name: Lint Workflow Files (jactionlint)
+      - name: Lint Workflow Files (arbitre)
         if: needs.changes.outputs.workflows == 'true'
         run: mise run lint-actions
 

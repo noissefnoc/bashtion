@@ -40,7 +40,7 @@ mise run test-go
 # Run Bats sample test only
 mise run test-bats
 
-# Run all linters and security checks (golangci-lint, jactionlint, zizmor, gh actions-lock, gitleaks)
+# Run all linters and security checks (golangci-lint, arbitre, zizmor, gh actions-lock, gitleaks)
 mise run lint
 
 # Run gomutants self-mutation testing against bashtion's own codebase
